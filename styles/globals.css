@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Roboto+Slab:wght@500;700&display=swap');
+
+@import "tailwindcss";
+
+body {
+  font-family: "", sans-serif;
+}
+
+/* Automatically switch to Roboto Slab for text over 20px */
+h1, h2, h3, h4, h5, h6,
+.text-xl, .text-2xl, .text-3xl, .text-4xl, .text-5xl, .text-6xl {
+  font-family: 'Roboto Slab', serif;
+}
+
+[data-next-badge] {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+

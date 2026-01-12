@@ -1,0 +1,74 @@
+{
+    "id": "financial_overview",
+    "sources": {
+        "financials": []
+    },
+    "subsections": [
+        {
+            "cost_structure": {
+                "chart_data": [
+                    {
+                        "cost": 430,
+                        "name": "Year 1",
+                        "profit": -180,
+                        "revenue": 250
+                    },
+                    {
+                        "cost": 500,
+                        "name": "Year 3",
+                        "profit": 500,
+                        "revenue": 1000
+                    },
+                    {
+                        "cost": 1000,
+                        "name": "Year 5",
+                        "profit": 2000,
+                        "revenue": 3000
+                    }
+                ],
+                "currency": "USD",
+                "major_costs": {
+                    "points": [
+                        "Sales & Marketing: $100,000 for initial outreach and branding efforts.",
+                        "R&D: $80,000 for product development and feature enhancements.",
+                        "G&A: $150,000 for office space and staff salaries for USA operations."
+                    ]
+                },
+                "scale_unit": "thousands"
+            },
+            "revenue_and_funding": {
+                "blocks": [
+                    {
+                        "bottom_section": {
+                            "points": [
+                                "Subscription-based model offering tiered access to validation tools and insights.",
+                                "Competitive pricing with monthly and annual subscriptions.",
+                                "Expansion into new markets to increase subscriber base and revenue."
+                            ],
+                            "title": "Revenue Streams"
+                        },
+                        "top_section": {
+                            "title": "Estimated Revenue",
+                            "value": "$1 million"
+                        }
+                    },
+                    {
+                        "bottom_section": {
+                            "points": [
+                                "Seeking seed funding from local Angel Networks.",
+                                "Targeting early-stage venture capital firms focused on tech startups.",
+                                "Explore strategic partnerships for potential funding opportunities."
+                            ],
+                            "title": "Potential Funding Strategies"
+                        },
+                        "top_section": {
+                            "title": "Funding Required",
+                            "value": "$500,000"
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "title": "Financial Overview"
+}
